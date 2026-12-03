@@ -3,7 +3,7 @@ cask "rigdepot" do
   name "rigdepot"
   desc "One depot for your team's AI coding rig"
   homepage "https://github.com/code2rich/rigdepot"
-  version "0.1.0"
+  version "0.2.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -17,22 +17,22 @@ cask "rigdepot" do
   on_macos do
     on_intel do
       url "https://github.com/code2rich/rigdepot/releases/download/v#{version}/rgd_#{version}_darwin_amd64.tar.gz"
-      sha256 "87201aa18fee4fab385103b7c94300475e7e43b49d8b01bc7f75db9b46d7acca"
+      sha256 "34a6d63fba3e4b6e20f47f2a3805b2b99f175b203da74e546fb374c15d6740dd"
     end
     on_arm do
       url "https://github.com/code2rich/rigdepot/releases/download/v#{version}/rgd_#{version}_darwin_arm64.tar.gz"
-      sha256 "d9f566418902f540719772388011cd724d9a2bb5fb6610ff80b6d0cbbace1bd5"
+      sha256 "308c80c1e1be733174329d5b22432410a378a0445ee4ad5b47069fbed484db1e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/code2rich/rigdepot/releases/download/v#{version}/rgd_#{version}_linux_amd64.tar.gz"
-      sha256 "f76ed681f7f9e56e6aa5743e57d81dbca27b1de0eb42b6c2b74458fdb6e27d5b"
+      sha256 "4db7e1ee3bf26868c700eb1dd922720fd4c51214c8fe7e7693911096eebc923e"
     end
     on_arm do
       url "https://github.com/code2rich/rigdepot/releases/download/v#{version}/rgd_#{version}_linux_arm64.tar.gz"
-      sha256 "245cc5b54558b52e28d377ddf28317ffc0c66fcf3ff4c9ad85c994d82f36c573"
+      sha256 "4735db40ca367e0e9c85450488ac54ba646bfd46019c619f4846f76d35055a50"
     end
   end
 
